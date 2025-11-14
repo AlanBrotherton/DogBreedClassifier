@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Model files
+*.h5
+*.keras
+
+# Streamlit cache
+.streamlit/
+
+# OS files
+.DS_Store
+
+# Environment files
+.env
+venv/
+.envrc
+
+# Logs
+*.log
+
+# Data
+DogPictures/
+
+# VS Code
+.vscode/
+
+# Other
+*.tmp
+*.bak
